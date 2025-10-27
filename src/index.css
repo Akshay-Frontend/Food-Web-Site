@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body{
+    background: rgb(244, 244, 244);
+}
+
+
+@media (max-width:320px) {
+ #set-mobile-view{
+  gap: 17px;
+}
+    
+}
+
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+
